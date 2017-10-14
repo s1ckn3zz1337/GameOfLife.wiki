@@ -1,8 +1,8 @@
 Example for a 3 x 3 Matrix with the following mapping
 
 {  
- x : xSizeOfMatrix, (int)  
- y : ySizeOfMatrix, (int)  
+ x : 3,  
+ y : 3,
  field: [  
          [true, true, true],  
          [false,true,false],  
